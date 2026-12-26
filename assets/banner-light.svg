@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 204" width="840" height="204" role="img" aria-labelledby="banner-light-title banner-light-desc">
+  <title id="banner-light-title">Artem Konotopchyk — Data Scientist @ IBM · Vilnius</title>
+  <desc id="banner-light-desc">GitHub profile banner for Artem Konotopchyk: Agentic Systems, Low-Latency Inference, and AI Infrastructure.</desc>
+  <defs>
+    <clipPath id="card-clip-light">
+      <rect x="0" y="0" width="840" height="204" rx="12" />
+    </clipPath>
+    <radialGradient id="field-glow-light" cx="87%" cy="54%" r="34%">
+      <stop offset="0%" stop-color="#4a6b00" stop-opacity="0.08" />
+      <stop offset="65%" stop-color="#4a6b00" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#f8f7fc" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Canvas -->
+    <rect x="0" y="0" width="840" height="204" fill="#f8f7fc" />
+    <rect x="0" y="0" width="840" height="204" fill="url(#field-glow-light)" />
+
+    <!-- Subtle coordinate grid -->
+    <g stroke="#130e29" stroke-opacity="0.055" stroke-width="1">
+      <line x1="0" y1="51" x2="840" y2="51" />
+      <line x1="0" y1="102" x2="840" y2="102" />
+      <line x1="0" y1="153" x2="840" y2="153" />
+      <line x1="610" y1="0" x2="610" y2="204" />
+      <line x1="690" y1="0" x2="690" y2="204" />
+      <line x1="770" y1="0" x2="770" y2="204" />
+    </g>
+
+    <!-- Right-hand quantum / vector field lattice -->
+    <g transform="translate(734, 112)">
+      <line x1="-60" y1="0" x2="60" y2="0" stroke="#130e29" stroke-opacity="0.08" stroke-width="1" />
+      <line x1="0" y1="-58" x2="0" y2="58" stroke="#130e29" stroke-opacity="0.08" stroke-width="1" />
+      <circle cx="0" cy="0" r="50" fill="none" stroke="#130e29" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 4" />
+      <ellipse cx="0" cy="0" rx="50" ry="18" fill="none" stroke="#4a6b00" stroke-opacity="0.34" stroke-width="1.25" transform="rotate(-24)" />
+      <ellipse cx="0" cy="0" rx="50" ry="18" fill="none" stroke="#554c7a" stroke-opacity="0.22" stroke-width="1" transform="rotate(36)" />
+      <circle cx="0" cy="0" r="3.4" fill="#4a6b00" />
+      <circle cx="40" cy="-19" r="2.8" fill="#4a6b00" />
+      <circle cx="-34" cy="21" r="2.3" fill="#554c7a" />
+    </g>
+
+    <!-- Top eyebrow pill -->
+    <rect x="36" y="26" width="276" height="24" rx="12" fill="#4a6b00" fill-opacity="0.09" stroke="#4a6b00" stroke-opacity="0.30" stroke-width="1" />
+    <text x="174" y="41.5" text-anchor="middle" fill="#4a6b00" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.1">DATA SCIENTIST @ IBM · VILNIUS</text>
+
+    <!-- Top-right monogram -->
+    <text x="804" y="42" text-anchor="end" fill="#4a6b00" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1">AK⚛</text>
+
+    <!-- Main heading -->
+    <text x="36" y="102" fill="#130e29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8">Artem Konotopchyk</text>
+
+    <!-- Systems & Reliability subline -->
+    <text x="36" y="132" fill="#554c7a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Agentic Systems · Low-Latency Inference · AI Infrastructure</text>
+
+    <!-- Bottom coordinate signature -->
+    <text x="36" y="176" fill="#4a6b00" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.5">VILNIUS, LT · IBM DATA SCIENCE · krialm.github.io/Profile ↗</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="839" height="203" rx="12" fill="none" stroke="#dcd6f2" stroke-width="1" />
+</svg>
